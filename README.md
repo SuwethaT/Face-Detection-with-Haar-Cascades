@@ -56,6 +56,7 @@ iv) Perform face detection with label in real-time video from webcam.
 
 ### Program 
 #---
+
 import cv2
 
 import matplotlib.pyplot as plt
@@ -85,9 +86,13 @@ plt.title("Extracted ROI")
 plt.axis('off')
 
 plt.show()
+
 #---
+
 <img width="1118" height="582" alt="image" src="https://github.com/user-attachments/assets/0d70298f-c1e7-4beb-aaa5-d1cd63570b70" />
+
 #---
+
 import cv2
 
 import matplotlib.pyplot as plt
@@ -116,9 +121,13 @@ plt.title("Face Detection")
 plt.axis('off')
 
 plt.show()
+
 #---
+
 <img width="526" height="565" alt="image" src="https://github.com/user-attachments/assets/64f964f1-20d3-4db8-a12c-0ac4f0334457" />
+
 #---
+
 import cv2
 
 import matplotlib.pyplot as plt
@@ -174,9 +183,13 @@ plt.imshow(img)
 plt.title("Eye Detection")
 plt.axis('off')
 plt.show()
+
 #---
+
 <img width="935" height="835" alt="image" src="https://github.com/user-attachments/assets/6ab09830-6817-4256-9cf0-c490aecf0acc" />
+
 #---
+
 import cv2
 import matplotlib.pyplot as plt
 
@@ -235,7 +248,9 @@ finally:
     cap.release()
     plt.ioff()
     plt.close()
+    
 #---
+
 <img width="765" height="556" alt="image" src="https://github.com/user-attachments/assets/257be242-0fde-4bd1-971f-2010fc5f7767" />
 
 RESULT 
